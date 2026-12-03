@@ -4366,6 +4366,34 @@
     "link": "https://www.rwdstco.com/product-item/single-cell-suspension-dissociator/"
   },
   {
+    "id": "rwd-micromanipulator",
+    "name": "MM-500 Motorized Micromanipulator",
+    "model": "MM-500",
+    "categoryId": "neural-circuit",
+    "categoryName": "Neural Circuit Research & Fiber Photometry",
+    "manufacturer": "RWD Life Science",
+    "tagline": "The MM-500 is designed to meet the diverse positioning needs of the scientific communit...",
+    "description": "The MM-500 is designed to meet the diverse positioning needs of the scientific community for patch clamp experiments, extracellular recording, microinjection, intracellular recording, and precision robotic positioning applications.",
+    "highlights": [
+      "Authentic RWD Life Science Neural Circuit Research & Fiber Photometry",
+      "Engineered for rigorous research standards",
+      "Full procurement and support coordination from NSH"
+    ],
+    "specifications": {
+      "Model": "MM-500",
+      "Category": "Neural Circuit Research & Fiber Photometry",
+      "Manufacturer": "RWD Life Science"
+    },
+    "image": {
+      "src": "https://www.rwdstco.com/wp-content/uploads/2021/07/MM-500-Motorized-Micromanipulator.jpg",
+      "alt": "MM-500 Motorized Micromanipulator (MM-500) - RWD Life Science"
+    },
+    "featured": false,
+    "bestSeller": false,
+    "isNew": true,
+    "link": "https://www.rwdstco.com/product-item/micromanipulator/"
+  },
+  {
     "id": "rwd-fs800a-cryostats",
     "name": "Minux® FS800A Cryostats",
     "model": "FS800A",
