@@ -112,13 +112,13 @@
     "link": "https://www.rwdstco.com/product-item/dissociation-kit_15/"
   },
   {
-    "id": "rwd-co2-incubator-app",
-    "name": "CO2 Incubator App",
-    "model": "CO2",
+    "id": "rwd-rwd-rlink-app",
+    "name": "RLink App",
+    "model": "RLink",
     "categoryId": "cell-biology",
     "categoryName": "Cell & Molecular Biology",
     "manufacturer": "RWD Life Science",
-    "tagline": "The RWD D165HT CO₂ incubator for cell culture achieves precise three-gas control by regula...",
+    "tagline": "The RWD D165HT CO₂ incubator for cell culture achieves precise three-gas control by reg...",
     "description": "The RWD D165HT CO₂ incubator for cell culture achieves precise three-gas control by regulating the input of CO₂ or N₂.",
     "highlights": [
       "Authentic RWD Life Science Cell & Molecular Biology",
@@ -126,18 +126,18 @@
       "Full procurement and support coordination from NSH"
     ],
     "specifications": {
-      "Model": "CO2",
+      "Model": "RLink",
       "Category": "Cell & Molecular Biology",
       "Manufacturer": "RWD Life Science"
     },
     "image": {
-      "src": "https://www.rwdstco.com/wp-content/uploads/2025/05/D165H-CO2-Incubator-1.jpg",
-      "alt": "CO2 Incubator App (CO2) - RWD Life Science"
+      "src": "/placeholder-product.png",
+      "alt": "RLink App (RLink) - RWD Life Science"
     },
     "featured": false,
     "bestSeller": false,
     "isNew": true,
-    "link": "https://www.rwdstco.com/product-item/co2-incubator-app/"
+    "link": "https://www.rwdstco.com/product-item/rwd-rlink-app/"
   },
   {
     "id": "rwd-rs-100-reusable-cell-counting-slide",
